@@ -1,0 +1,189 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+body {
+    background-color: #f4f6f8;
+    padding: 30px;
+}
+
+
+.container {
+    width: 95%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+
+h2 {
+    color: #444;
+    margin-bottom: 20px;
+}
+
+
+.form-section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+
+    box-shadow:
+        0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+#productForm {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+
+input {
+    flex: 1;
+    min-width: 180px;
+
+    padding: 12px;
+
+    border: 1px solid #ccc;
+    border-radius: 5px;
+
+    font-size: 15px;
+}
+
+
+input:focus {
+    outline: none;
+
+    border-color: #007bff;
+
+    box-shadow:
+        0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+
+button {
+    padding: 12px 20px;
+
+    border: none;
+    border-radius: 5px;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 15px;
+
+    background-color: #007bff;
+}
+
+
+button:hover {
+    background-color: #0056b3;
+}
+
+
+.cancel-btn {
+    background-color: #6c757d;
+}
+
+
+.cancel-btn:hover {
+    background-color: #545b62;
+}
+
+
+.table-section {
+    background-color: white;
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+table {
+    width: 100%;
+
+    border-collapse: collapse;
+}
+
+
+th,
+td {
+    padding: 14px;
+
+    text-align: center;
+
+    border: 1px solid #ddd;
+}
+
+
+th {
+    background-color: #007bff;
+
+    color: white;
+}
+
+
+tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+
+.edit-btn {
+    background-color: #28a745;
+
+    margin-right: 5px;
+}
+
+
+.edit-btn:hover {
+    background-color: #1e7e34;
+}
+
+
+.delete-btn {
+    background-color: #dc3545;
+}
+
+
+.delete-btn:hover {
+    background-color: #bd2130;
+}
+
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        width: 100%;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th,
+    td {
+        padding: 8px;
+    }
+
+}

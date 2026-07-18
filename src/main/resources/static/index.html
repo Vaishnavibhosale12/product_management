@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Product Management System</title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+    <div class="container">
+
+
+        <h1>
+            Product Management System
+        </h1>
+
+
+   
+
+        <div class="form-container">
+
+
+            <input
+                type="text"
+                id="productName"
+                placeholder="Product Name"
+            >
+
+
+            <input
+                type="text"
+                id="category"
+                placeholder="Category"
+            >
+
+
+            <input
+                type="number"
+                id="price"
+                placeholder="Price"
+            >
+
+
+            <input
+                type="number"
+                id="quantity"
+                placeholder="Quantity"
+            >
+
+
+            <button
+                type="button"
+                id="saveBtn"
+                onclick="saveProduct()"
+            >
+
+                Add Product
+
+            </button>
+
+
+            <button
+                type="button"
+                class="clear-btn"
+                onclick="clearForm()"
+            >
+
+                Clear
+
+            </button>
+
+
+        </div>
+
+
+
+        <div class="search-container">
+
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search product by name"
+            >
+
+
+            <button
+                type="button"
+                onclick="searchProduct()"
+            >
+
+                Search
+
+            </button>
+
+
+            <button
+                type="button"
+                onclick="loadProducts()"
+            >
+
+                Show All
+
+            </button>
+
+
+        </div>
+
+
+      
+
+        <table>
+
+
+            <thead>
+
+                <tr>
+
+                    <th>
+                        ID
+                    </th>
+
+
+                    <th>
+                        Product Name
+                    </th>
+
+
+                    <th>
+                        Category
+                    </th>
+
+
+                    <th>
+                        Price
+                    </th>
+
+
+                    <th>
+                        Quantity
+                    </th>
+
+
+                    <th>
+                        Actions
+                    </th>
+
+                </tr>
+
+            </thead>
+
+
+            <tbody
+                id="productTableBody"
+            >
+
+               
+
+            </tbody>
+
+
+        </table>
+
+
+    </div>
+
+
+    <script
+        src="js/script.js">
+    </script>
+
+
+</body>
+
+</html>
+
